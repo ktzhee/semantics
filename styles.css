@@ -1,0 +1,111 @@
+
+header {
+    background-color: rgb(150, 227, 255);
+    width: 1200px;
+    height: 150px;
+    margin-top: 0px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    color: white;
+    text-shadow:
+                0 0 5px rgb(75, 143, 199),
+                0 0 10px rgb(75, 143, 199),
+                0 0 20px rgb(75, 143, 199),
+                0 0 40px rgb(75, 143, 199),
+                0 0 80px rgb(75, 143, 199);
+    box-shadow: 0px 0px 15px 5px #52a3d4 inset;
+}
+
+h1 {
+    font-size: 50px;
+    margin-bottom: 2px;
+}
+
+a {
+     float: left;
+    padding-left: 30px; 
+    padding-right: 30px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color:rgb(85, 161, 223);
+    background-color: rgb(255, 255, 255);
+    border: 1px solid rgb(53, 101, 141);
+    margin: 30px;
+    position: relative;
+    left: 320px;
+    bottom: 35px;
+}
+
+nav {
+    background-image: linear-gradient(to bottom, rgb(93, 182, 255), rgb(138, 224, 255), rgb(172, 233, 255),rgb(194, 239, 255));
+    width: 1200px;
+    height: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    text-align: center;
+    color: white;
+    padding-bottom: 10px;
+    padding-top: 30px;
+    font-size: 20px;
+    margin-bottom: 0px;
+}
+
+section {
+    background-color: rgb(204, 247, 255);
+    width: 800px;
+    position: relative;
+    left: 160px;
+    bottom: 45px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 0px;
+    padding: 20px;
+    padding-bottom: 90px;
+    padding-top: 27px;
+    float: left;
+    box-shadow: 0px 0px 15px 5px #52a3d4 inset;
+    color: #005184;
+}
+
+aside {
+    background-image: linear-gradient(to bottom right, rgb(255, 255, 255), rgb(194, 239, 255), rgb(172, 233, 255), rgb(138, 224, 255), rgb(93, 182, 255));
+    width: 320px;
+    position: relative;
+    right: 160px;
+    bottom: 45px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 0px;
+    padding: 20px;
+    padding-bottom: 40px;
+    float: right;
+    box-shadow: 0px 0px 15px 5px #52a3d4 inset;
+    color: #005184;
+}
+
+img {
+    width: 250px;
+    height: auto;
+    display: block;
+}
+
+footer {
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    width: 1200px;
+    height: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    color: rgb(28, 115, 169);
+    position: relative;
+    top: 430px;
+    box-shadow: 0px 0px 10px 2px #52a3d4 inset;
+}
